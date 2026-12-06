@@ -2,9 +2,9 @@
 
 # 🧠 Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-85-blue?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Streak-2_days-orange?style=for-the-badge)
-![Last Synced](https://img.shields.io/badge/Last_Synced-12--5--2026-green?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-87-blue?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Streak-3_days-orange?style=for-the-badge)
+![Last Synced](https://img.shields.io/badge/Last_Synced-12--6--2026-green?style=for-the-badge)
 
 > 🚀 Auto-synced by [**PushMyCode**](https://github.com/PushMyCode-HQ) — solve it, forget it, it's on GitHub.
 
@@ -16,16 +16,16 @@
 
 | Difficulty | Solved |
 |:---:|:---:|
-| 🟢 Easy | **2** |
-| 🟡 Medium | **83** |
+| 🟢 Easy | **3** |
+| 🟡 Medium | **84** |
 | 🔴 Hard | **0** |
-| **Total** | **85** |
+| **Total** | **87** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **41** |
+| Java | **43** |
 | SQL | **30** |
 | C++ | **10** |
 | db2 | **4** |
@@ -47,33 +47,6 @@
 
 <div align="center">
 
-*Last updated: 2026-12-05* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
+*Last updated: 2026-12-06* · Powered by [**PushMyCode**](https://github.com/PushMyCode-HQ)
 
 </div>
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [0268-missing-number](https://github.com/tyagiakshara016-glitch/DSA-LeetCode/tree/master/0268-missing-number) |
-## Hash Table
-|  |
-| ------- |
-| [0268-missing-number](https://github.com/tyagiakshara016-glitch/DSA-LeetCode/tree/master/0268-missing-number) |
-## Math
-|  |
-| ------- |
-| [0268-missing-number](https://github.com/tyagiakshara016-glitch/DSA-LeetCode/tree/master/0268-missing-number) |
-## Binary Search
-|  |
-| ------- |
-| [0268-missing-number](https://github.com/tyagiakshara016-glitch/DSA-LeetCode/tree/master/0268-missing-number) |
-## Bit Manipulation
-|  |
-| ------- |
-| [0268-missing-number](https://github.com/tyagiakshara016-glitch/DSA-LeetCode/tree/master/0268-missing-number) |
-## Sorting
-|  |
-| ------- |
-| [0268-missing-number](https://github.com/tyagiakshara016-glitch/DSA-LeetCode/tree/master/0268-missing-number) |
-<!---LeetCode Topics End-->
