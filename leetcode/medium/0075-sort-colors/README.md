@@ -49,14 +49,23 @@ The array has one each of 0, 1, and 2, arranged in-place in the order 0, 1, 2.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms  
-**Memory:** 42.3 MB  
-**Submitted:** 2026-12-11T05:17:35.754Z  
+**Runtime:** 3 ms (beats 6.66%)  
+**Memory:** 42.8 MB (beats 85.43%)  
+**Submitted:** 2026-12-11T05:23:34.577Z  
 
 ```java
 class Solution {
-    public void sortColors(int[] nums) {
-        Arrays.sort(nums);
+    public void sortColors(int[] arr) {
+       int n  = arr.length;
+       for(int i = 0;i<n-1;i++){
+        for(int j = 0;j<n-i-1;j++){
+            if(arr[j]>arr[j+1]){
+            int temp = arr[j];
+            arr[j] = arr[j+1];
+            arr[j+1]=temp;
+        }
+        }
+       }
        
     }
 }
