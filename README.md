@@ -1,3 +1,15 @@
+
+<div align="center">
+  <img src="./akshara-banner.png"
+       width="100%"
+       alt="Akshara Tyagi - DSA Java"/>
+</div>
+
+<br/>
+
+
+
+
 <div align="center">
 
 # 🧠 Coding Solutions
